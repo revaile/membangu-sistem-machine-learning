@@ -1,0 +1,32 @@
+artifact_path: file:C:/DICODING/Eksperimen_SML_Ade-Ripaldi-Nuralimm/mlruns/240081593884739959/models/m-0cce81891fd744c08b3f749eee689b95/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+is_signature_from_type_hint: false
+mlflow_version: 3.5.0
+model_id: m-0cce81891fd744c08b3f749eee689b95
+model_size_bytes: 2440763
+model_uuid: m-0cce81891fd744c08b3f749eee689b95
+prompts: null
+run_id: 1a6b80e4c7144d97bee4dc45566268c6
+signature:
+  inputs: '[{"type": "double", "name": "Pclass", "required": true}, {"type": "double",
+    "name": "Sex", "required": true}, {"type": "double", "name": "Age", "required":
+    true}, {"type": "double", "name": "SibSp", "required": true}, {"type": "double",
+    "name": "Parch", "required": true}, {"type": "double", "name": "Fare", "required":
+    true}, {"type": "double", "name": "Embarked", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-10-19 16:24:56.366746'

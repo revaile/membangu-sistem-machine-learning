@@ -1,0 +1,11 @@
+digest: b534f163
+name: dataset
+profile: '{"num_rows": 712, "num_elements": 4984}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "Pclass", "required": true},
+  {"type": "double", "name": "Sex", "required": true}, {"type": "double", "name":
+  "Age", "required": true}, {"type": "double", "name": "SibSp", "required": true},
+  {"type": "double", "name": "Parch", "required": true}, {"type": "double", "name":
+  "Fare", "required": true}, {"type": "double", "name": "Embarked", "required": true}]}'
+source: '{"tags": {"mlflow.user": "gothr", "mlflow.source.name": "c:/DICODING/Eksperimen_SML_Ade-Ripaldi-Nuralimm/Membangun_model/modelling.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "a8d64ef28552ef3ca32e5d7255b97ca65435b2db"}}'
+source_type: code

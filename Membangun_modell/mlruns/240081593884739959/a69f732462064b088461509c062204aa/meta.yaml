@@ -1,0 +1,14 @@
+artifact_uri: file:C:/DICODING/Eksperimen_SML_Ade-Ripaldi-Nuralimm/mlruns/240081593884739959/a69f732462064b088461509c062204aa/artifacts
+end_time: 1760890875247
+entry_point_name: ''
+experiment_id: '240081593884739959'
+lifecycle_stage: active
+run_id: a69f732462064b088461509c062204aa
+run_name: RandomForest_AutoLog
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760890862849
+status: 3
+tags: []
+user_id: gothr

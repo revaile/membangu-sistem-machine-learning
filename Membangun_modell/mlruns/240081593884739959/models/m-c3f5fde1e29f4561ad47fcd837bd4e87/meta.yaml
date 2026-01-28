@@ -1,0 +1,10 @@
+artifact_location: file:C:/DICODING/Eksperimen_SML_Ade-Ripaldi-Nuralimm/mlruns/240081593884739959/models/m-c3f5fde1e29f4561ad47fcd837bd4e87/artifacts
+creation_timestamp: 1760890863135
+experiment_id: '240081593884739959'
+last_updated_timestamp: 1760890869082
+model_id: m-c3f5fde1e29f4561ad47fcd837bd4e87
+model_type: null
+name: model
+source_run_id: a69f732462064b088461509c062204aa
+status: 2
+status_message: null
